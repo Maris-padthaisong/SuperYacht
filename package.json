@@ -1,0 +1,14 @@
+{
+  "name": "my-super-yacht-showroom-api",
+  "version": "1.0.0",
+  "description": "Simple Express backend for a yacht showroom project",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
